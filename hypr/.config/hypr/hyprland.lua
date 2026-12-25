@@ -21,6 +21,20 @@ hl.monitor({
     position = "auto",
     scale    = "auto",
 })
+hl.monitor({
+  output = "DP-3",
+  mode = "preferred",
+  position = "1080x840",
+  scale = 1,
+})
+hl.monitor({
+  output = "DP-2",
+  mode = "preferred",
+  position = "0x0",
+  scale = 1,
+  transform = 1,
+})
+
 
 
 ---------------------
